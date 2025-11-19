@@ -7,6 +7,8 @@ import Person3OutlinedIcon from "@mui/icons-material/Person3Outlined";
 import ShoppingCartOutlinedIcon from "@mui/icons-material/ShoppingCartOutlined";
 import MonetizationOnOutlinedIcon from "@mui/icons-material/MonetizationOnOutlined";
 import AccountBalanceWalletOutlinedIcon from "@mui/icons-material/AccountBalanceWalletOutlined";
+import Chart from "../Chart/Chart";
+import Feature from "../Featured/Feature";
 
 const Home = () => {
   const widgetInfo = [
@@ -60,6 +62,10 @@ const Home = () => {
               />
             );
           })}
+        </div>
+        <div className="charts">
+          <Chart />
+          <Feature />
         </div>
       </div>
     </div>
