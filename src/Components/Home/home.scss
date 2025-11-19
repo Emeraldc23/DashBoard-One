@@ -1,0 +1,19 @@
+.homeLayout{
+    display: flex;
+    .homeNavbar{
+        flex: 6;
+        .widgets{
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+
+            .icon{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 3px,
+            }
+        }
+        
+    }
+}
