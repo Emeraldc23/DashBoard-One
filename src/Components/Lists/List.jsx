@@ -13,9 +13,13 @@ const Lists = () => {
     <main className="list">
       <h2>Recent Transactions</h2>
       <TableContainer component={Paper}>
-        <Table sx={{ minWidth: 650 }} aria-label="simple table">
+        <Table
+          sx={{ minWidth: 650 }}
+          aria-label="simple table"
+          className="table"
+        >
           <TableHead>
-            <TableRow>
+            <TableRow className="tableRow">
               <TableCell className="tableCell">Tracking ID</TableCell>
               <TableCell className="tableCell">Product</TableCell>
               <TableCell className="tableCell">Customers</TableCell>
@@ -25,28 +29,32 @@ const Lists = () => {
               <TableCell className="tableCell">Status</TableCell>
             </TableRow>
           </TableHead>
-          <TableBody>
+          <TableBody className="tbody">
             {rows.map((prod) => (
-              <TableRow key={prod.id}>
-                <TableCell component="th" scope="row">
-                  {prod.id}
-                </TableCell>
-                <TableCell className="tableCell">{prod.product}</TableCell>
+              <TableRow key={prod.id} className="tRow">
+                <TableCell className="tableCell">{prod.id}</TableCell>
                 <TableCell className="tableCell">
-                  <img
-                    src={prod.image}
-                    alt=""
-                    width={50}
-                    height={50}
-                    className="prodImage"
-                  />
-                  {prod.category}
+                  <div className="products">
+                    <img
+                      src={prod.image}
+                      alt=""
+                      width={50}
+                      height={50}
+                      className="prodImage"
+                    />
+                    <span>{prod.product}</span>
+                  </div>
                 </TableCell>
+                {/*   <TableCell className="tableCell">{prod.category}</TableCell> */}
                 <TableCell className="tableCell">{prod.customer}</TableCell>
                 <TableCell className="tableCell">{prod.date}</TableCell>
                 <TableCell className="tableCell">{prod.price}</TableCell>
                 <TableCell className="tableCell">{prod.method}</TableCell>
-                <TableCell className="tableCell">{prod.status}</TableCell>
+                <TableCell className="tableCell">
+                  <span className={` Status ${prod.status}`}>
+                    {prod.status}
+                  </span>
+                </TableCell>
               </TableRow>
             ))}
           </TableBody>

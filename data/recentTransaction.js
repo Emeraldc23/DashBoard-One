@@ -1,3 +1,24 @@
+import image1 from "./images/image_1.jpg";
+import image2 from "./images/image_2.jpg";
+import image3 from "./images/image_3.jpg";
+import image4 from "./images/image_4.jpg";
+import image5 from "./images/image_5.jpg";
+import image6 from "./images/image_6.jpg";
+import image7 from "./images/image_7.jpg";
+import image8 from "./images/image_8.jpg";
+import image9 from "./images/image_9.jpg";
+import image10 from "./images/image_10.jpg";
+import image11 from "./images/image_11.jpg";
+import image12 from "./images/image_12.jpg";
+import image13 from "./images/image_13.jpg";
+import image14 from "./images/image_14.jpg";
+import image15 from "./images/image_15.jpg";
+import image16 from "./images/image_16.jpg";
+import image17 from "./images/image_17.jpg";
+import image18 from "./images/image_18.jpg";
+import image19 from "./images/image_19.jpg";
+import image20 from "./images/image_20.jpg";
+
 const rows = [
   {
     id: 1,
@@ -8,8 +29,8 @@ const rows = [
     category: "men's clothing",
     date: "12th November",
     method: "Online Payment",
-    status: "Pending",
-    image: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+    status: "Approved",
+    image: image1,
     customer: "Martins",
   },
   {
@@ -22,8 +43,7 @@ const rows = [
     date: "12th November",
     method: "Online Payment",
     status: "Pending",
-    image:
-      "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png",
+    image: image2,
     customer: "Martins",
   },
   {
@@ -35,8 +55,8 @@ const rows = [
     category: "men's clothing",
     date: "12th November",
     method: "Online Payment",
-    status: "Pending",
-    image: "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
+    status: "Approved",
+    image: image3,
     customer: "Martins",
   },
   {
@@ -49,7 +69,7 @@ const rows = [
     date: "12th November",
     method: "Online Payment",
     status: "Pending",
-    image: "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png",
+    image: image4,
     customer: "Martins",
   },
   {
@@ -63,7 +83,7 @@ const rows = [
     date: "12th November",
     method: "Online Payment",
     status: "Pending",
-    image: "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
+    image: image5,
     customer: "Martins",
   },
   {
@@ -75,8 +95,8 @@ const rows = [
     category: "jewelery",
     date: "12th November",
     method: "Online Payment",
-    status: "Pending",
-    image: "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png",
+    status: "Approved",
+    image: image6,
     customer: "Martins",
   },
   {
@@ -88,8 +108,8 @@ const rows = [
     category: "jewelery",
     date: "12th November",
     method: "Online Payment",
-    status: "Pending",
-    image: "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png",
+    status: "Approved",
+    image: image7,
     customer: "Martins",
   },
   {
@@ -101,8 +121,8 @@ const rows = [
     category: "jewelery",
     date: "12th November",
     method: "Online Payment",
-    status: "Pending",
-    image: "https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png",
+    status: "Approved",
+    image: image8,
     customer: "Martins",
   },
   {
@@ -115,7 +135,7 @@ const rows = [
     date: "12th November",
     method: "Online Payment",
     status: "Pending",
-    image: "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png",
+    image: image9,
     customer: "Martins",
   },
   {
@@ -128,7 +148,7 @@ const rows = [
     date: "12th November",
     method: "Online Payment",
     status: "Pending",
-    image: "https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png",
+    image: image10,
     customer: "Martins",
   },
   {
@@ -142,7 +162,7 @@ const rows = [
     date: "12th November",
     method: "Online Payment",
     status: "Pending",
-    image: "https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png",
+    image: image11,
     customer: "Martins",
   },
   {
@@ -155,8 +175,8 @@ const rows = [
     category: "electronics",
     date: "12th November",
     method: "Online Payment",
-    status: "Pending",
-    image: "https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png",
+    status: "Approved",
+    image: image12,
     customer: "Martins",
   },
   {
@@ -168,8 +188,8 @@ const rows = [
     category: "electronics",
     date: "12th November",
     method: "Online Payment",
-    status: "Pending",
-    image: "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png",
+    status: "Approved",
+    image: image13,
     customer: "Martins",
   },
   {
@@ -182,8 +202,8 @@ const rows = [
     category: "electronics",
     date: "12th November",
     method: "Online Payment",
-    status: "Pending",
-    image: "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png",
+    status: "Approved",
+    image: image14,
     customer: "Martins",
   },
   {
@@ -195,8 +215,8 @@ const rows = [
     category: "women's clothing",
     date: "12th November",
     method: "Online Payment",
-    status: "Pending",
-    image: "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
+    status: "Approved",
+    image: image15,
     customer: "Martins",
   },
   {
@@ -210,7 +230,7 @@ const rows = [
     date: "12th November",
     method: "Online Payment",
     status: "Pending",
-    image: "https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png",
+    image: image16,
     customer: "Martins",
   },
   {
@@ -222,8 +242,8 @@ const rows = [
     category: "women's clothing",
     date: "12th November",
     method: "Online Payment",
-    status: "Pending",
-    image: "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png",
+    status: "Approved",
+    image: image17,
     customer: "Martins",
   },
   {
@@ -239,7 +259,7 @@ const rows = [
     date: "12th November",
     method: "Online Payment",
     status: "Pending",
-    image: "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png",
+    image: image18,
     customer: "Martins",
   },
   {
@@ -251,8 +271,8 @@ const rows = [
     category: "women's clothing",
     date: "12th November",
     method: "Online Payment",
-    status: "Pending",
-    image: "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+    status: "Approved",
+    image: image19,
     customer: "Martins",
   },
   {
@@ -265,7 +285,7 @@ const rows = [
     date: "12th November",
     method: "Online Payment",
     status: "Pending",
-    image: "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png",
+    image: image20,
     customer: "Martins",
   },
 ];
