@@ -9,6 +9,7 @@ import MonetizationOnOutlinedIcon from "@mui/icons-material/MonetizationOnOutlin
 import AccountBalanceWalletOutlinedIcon from "@mui/icons-material/AccountBalanceWalletOutlined";
 import Chart from "../Chart/Chart";
 import Feature from "../Featured/Feature";
+import Lists from "../Lists/List";
 
 const Home = () => {
   const widgetInfo = [
@@ -66,6 +67,9 @@ const Home = () => {
         <div className="charts">
           <Chart />
           <Feature />
+        </div>
+        <div className="recent_transaction">
+          <Lists />
         </div>
       </div>
     </div>
