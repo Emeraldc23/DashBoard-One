@@ -90,7 +90,7 @@ export default function Customers() {
     status: data.status,
   }));
 
-  const paginationModel = { page: 0, pageSize: 7 };
+  const paginationModel = { page: 0, pageSize: 10 };
   return (
     <main className="customers">
       <SideBar />
@@ -99,15 +99,15 @@ export default function Customers() {
         <div className="customerHeading">
           <h2>Add new user</h2>
 
-          <button className="btn">Add New</button>
+          <a className="btn">Add New</a>
         </div>
         <div className="table">
-          <Paper sx={{ height: 400, width: "100%" }}>
+          <Paper sx={{ height: 600, width: "100%" }}>
             <DataGrid
               rows={rows}
               columns={columns}
               initialState={{ pagination: { paginationModel } }}
-              pageSizeOptions={[5, 10]}
+              pageSizeOptions={[10, 20]}
               checkboxSelection
               sx={{ border: 0 }}
             />

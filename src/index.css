@@ -17,6 +17,7 @@ input {
   border: 0.5px solid grey;
 }
 
-button {
+a {
+  text-decoration: none;
   cursor: pointer;
 }
