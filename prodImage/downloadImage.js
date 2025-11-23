@@ -9,17 +9,20 @@ const downloadImage = (url, filepath) => {
 };
 
 const downloadAll = async () => {
-  const res = await fetch("https://fakestoreapi.com/products");
-  const products = await res.json();
+  const res = await fetch("https://randomuser.me/api/?results=20");
+  const data = await res.json();
 
-  products.forEach((p) => {
-    const imageUrl = p.image;
-    const filename = `image_${p.id}.jpg`;
+  data.results.forEach((p, index) => {
+    const imageUrl = p.picture.medium;
+    const filename = `image_${index + 1}.jpg`;
 
-    downloadImage(imageUrl, `./images/${filename}`);
+    downloadImage(imageUrl, `./userImage/${filename}`);
   });
 
   console.log("All images downloaded!");
 };
 
 downloadAll();
+/* https://randomuser.me/api/?results=10
+https://fakestoreapi.com/products
+*/
