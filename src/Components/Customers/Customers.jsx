@@ -6,10 +6,12 @@ import { DataGrid } from "@mui/x-data-grid";
 import Paper from "@mui/material/Paper";
 import userData from "../../../data/UserData";
 import { Button, Stack } from "@mui/material";
+import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 export default function Customers() {
   const [user, setUser] = useState(userData);
-  const actionData = [{ view: "View", del: "Delete" }];
+  const navigate = useNavigate();
   const columns = [
     { field: "id", headerName: "ID", width: 90 },
     {
@@ -49,32 +51,27 @@ export default function Customers() {
       field: "action",
       headerName: "Action",
       width: 180,
-      renderCell: () => {
-        return (
-          <Stack direction="row" spacing={1}>
-            {actionData.map((data, index) => (
-              <div key={index} className="btns">
-                <Button className="view">{data.view}</Button>
-                <Button
-                  onClick={() => handleDel(user.map((id) => id.id))}
-                  className="delete"
-                >
-                  {data.del}
-                </Button>
-              </div>
-            ))}
-          </Stack>
-        );
+      renderCell: (params) => {
+        const user = userData.find((u) => u.id === params.row.id);
+
+        if (!user) return null;
+
+        return user.actionData.map((data, index) => (
+          <div key={index} className="btns">
+            <Button
+              className="view"
+              onClick={() => navigate(`/customers/${params.row.id}`)}
+            >
+              {data.view}
+            </Button>
+
+            <Button className="delete" onClick={() => handleDel(params.row.id)}>
+              {data.del}
+            </Button>
+          </div>
+        ));
       },
     },
-    /* {
-      field: "fullName",
-      headerName: "Full name",
-      description: "This column has a value getter and is not sortable.",
-      sortable: false,
-      width: 160,
-      valueGetter: (value, row) => `${row.user || ""} ${row.email || ""}`,
-    }, */
   ];
 
   function handleDel(id) {
@@ -99,7 +96,10 @@ export default function Customers() {
         <div className="customerHeading">
           <h2>Add new user</h2>
 
-          <a className="btn">Add New</a>
+          <Link to="/customers/:customerId/new" className="btn">
+            {" "}
+            Add New
+          </Link>
         </div>
         <div className="table">
           <Paper sx={{ height: 600, width: "100%" }}>

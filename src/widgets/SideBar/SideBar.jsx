@@ -1,11 +1,15 @@
 import "../SideBar/sidebar.scss";
 import sideBar from "../../../data/data";
+import { Link } from "react-router-dom";
 
 export default function SideBar() {
   return (
     <main className="sideBar">
       <div className="top">
-        <span className="logo">Emerald Tech</span>
+        <Link to="/" style={{ textDecoration: "none" }}>
+          {" "}
+          <span className="logo">Emerald Tech</span>
+        </Link>
       </div>
       <hr />
       <div className="bottom">
@@ -18,10 +22,19 @@ export default function SideBar() {
                 const Icon = icons.icon;
                 return (
                   <div key={icons.iconText}>
-                    <li>
-                      <Icon className="icon" />
-                      <span>{icons.iconText}</span>
-                    </li>
+                    <Link
+                      to={
+                        icons.iconText === "Dashboard"
+                          ? "/"
+                          : `/${icons.iconText.toLowerCase()}`
+                      }
+                      className="link"
+                    >
+                      <li>
+                        <Icon className="icon" />
+                        <span>{icons.iconText}</span>
+                      </li>
+                    </Link>
                   </div>
                 );
               })}

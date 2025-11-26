@@ -8,10 +8,11 @@ import TableContainer from "@mui/material/TableContainer";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
 import Paper from "@mui/material/Paper";
-import rows from "../../../data/recentTransaction";
 import products from "../../../data/products";
+import { useNavigate } from "react-router-dom";
 
 const Products = () => {
+  const navigate = useNavigate();
   return (
     <div className="products">
       <SideBar />
@@ -20,7 +21,10 @@ const Products = () => {
         <div className="prodItem">
           <div className="prodHeading">
             <h2>Add New Product</h2>
-            <a href="" className="btn">
+            <a
+              onClick={() => navigate("/products/:productId/new")}
+              className="btn"
+            >
               Add New
             </a>
           </div>

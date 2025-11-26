@@ -12,8 +12,12 @@ import {
   Tooltip,
   Bar,
 } from "recharts";
+import userData from "../../../data/UserData";
+import { useState } from "react";
 
 const SinglePage = () => {
+  const [viewPage, setViewPage] = useState(false);
+
   const data = [
     {
       name: "January",
@@ -73,23 +77,31 @@ const SinglePage = () => {
                 />
               </div>
 
-              <div className="details">
-                <h2 className="itemTitle">Jane Doe</h2>
-                <div className="detailItem">
-                  <p className="itemKey">
-                    <span>Email:</span>Maduagwumartins16@gmail.com
-                  </p>
-                  <p className="itemValue">
-                    <span>Phone:</span>09039131265
-                  </p>
-                  <p className="itemValue">
-                    <span>Address:</span> Emene, Enugu
-                  </p>
-                  <p className="itemValue">
-                    <span>Country:</span>Nigeria
-                  </p>
-                </div>
-              </div>
+              {userData.map((user) => {
+                return (
+                  <div className="details" key={user.id}>
+                    <h2 className="itemTitle">{user.userName}</h2>
+                    <div className="detailItem">
+                      <p className="itemKey">
+                        <span>Email:</span>
+                        {user.email}
+                      </p>
+                      <p className="itemValue">
+                        <span>Phone:</span>
+                        {user.phone}
+                      </p>
+                      <p className="itemValue">
+                        <span>Address:</span>
+                        {user.address}
+                      </p>
+                      <p className="itemValue">
+                        <span>Country:</span>
+                        {user.country}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
           <div className="userSpending">

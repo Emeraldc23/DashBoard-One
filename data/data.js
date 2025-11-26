@@ -19,7 +19,7 @@ const sideBar = [
   {
     title: "LISTS",
     iconDetails: [
-      { icon: Person3OutlinedIcon, iconText: "Users" },
+      { icon: Person3OutlinedIcon, iconText: "Customers" },
       { icon: LocalGroceryStoreOutlinedIcon, iconText: "Products" },
       { icon: CreditCardOutlinedIcon, iconText: "Orders" },
     ],
