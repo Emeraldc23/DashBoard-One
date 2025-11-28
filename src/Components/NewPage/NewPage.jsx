@@ -24,7 +24,6 @@ const NewPage = ({ newInputs, title }) => {
       <div className="userContent">
         <NavBar />
         <div className="newUserDetails">
-          ;
           <div className="newUserHeading">
             <h2>{title}</h2>
           </div>

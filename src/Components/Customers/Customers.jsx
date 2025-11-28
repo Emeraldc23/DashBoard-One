@@ -110,6 +110,7 @@ export default function Customers() {
               pageSizeOptions={[10, 20]}
               checkboxSelection
               sx={{ border: 0 }}
+              className="mainTable"
             />
           </Paper>
         </div>

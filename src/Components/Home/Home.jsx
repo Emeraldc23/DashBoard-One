@@ -11,7 +11,7 @@ import Chart from "../Chart/Chart";
 import Feature from "../Featured/Feature";
 import Lists from "../Lists/List";
 
-const Home = () => {
+const Home = ({ darkMode, setDarkMode }) => {
   const widgetInfo = [
     {
       title: "Customers",
@@ -51,7 +51,7 @@ const Home = () => {
     <div className="homeLayout">
       <SideBar />
       <div className="homeNavbar">
-        <NavBar />
+        <NavBar darkMode={darkMode} setDarkMode={setDarkMode} />
         <div className="widgets">
           {widgetInfo.map((item, index) => {
             const Icon = item.icon;

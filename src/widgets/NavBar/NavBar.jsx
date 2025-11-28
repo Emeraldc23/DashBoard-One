@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import "../NavBar/navbar.scss";
 import LanguageOutlinedIcon from "@mui/icons-material/LanguageOutlined";
 import SearchOutlinedIcon from "@mui/icons-material/SearchOutlined";
@@ -8,9 +8,12 @@ import NotificationsActiveOutlinedIcon from "@mui/icons-material/NotificationsAc
 import ChatBubbleOutlineOutlinedIcon from "@mui/icons-material/ChatBubbleOutlineOutlined";
 import ListOutlinedIcon from "@mui/icons-material/ListOutlined";
 import profilepics from "../../assets/projectPic/profile_pics.jpg";
+import DarkModeIcon from "@mui/icons-material/DarkMode";
+import LightModeIcon from "@mui/icons-material/LightMode";
 
-const NavBar = () => {
+const NavBar = ({ setDarkMode, darkMode }) => {
   const [search, setSearch] = useState("");
+
   return (
     <main className="navigation">
       <nav className="navBar">
@@ -31,11 +34,14 @@ const NavBar = () => {
             </li>
             <li>
               <Switch
-                defaultChecked
+                checked={darkMode}
+                onChange={(e) => setDarkMode(e.target.checked)}
                 style={{
                   color: "rgb(10, 63, 10)",
                 }}
                 className="icon"
+                /* icon={<LightModeIcon />}
+                checkedIcon={<DarkModeIcon />} */
               />
               <span>Theme</span>
             </li>
