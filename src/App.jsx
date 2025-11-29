@@ -6,7 +6,7 @@ import NewPage from "./Components/NewPage/NewPage";
 import SinglePage from "./Components/SinglePage/SinglePage";
 import Login from "./Components/Login/Login";
 import Register from "./Components/Register/Register";
-import { newUserForm, newProductForm } from "../data/formData.JS";
+import { newUserForm, newProductForm } from "../data/newFormData";
 import { useContext, useState } from "react";
 import "./styles/darkMode.scss";
 import { DarkModeContext } from "./Context/darkModeContext";
