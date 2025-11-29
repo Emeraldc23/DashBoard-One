@@ -8,12 +8,13 @@ import NotificationsActiveOutlinedIcon from "@mui/icons-material/NotificationsAc
 import ChatBubbleOutlineOutlinedIcon from "@mui/icons-material/ChatBubbleOutlineOutlined";
 import ListOutlinedIcon from "@mui/icons-material/ListOutlined";
 import profilepics from "../../assets/projectPic/profile_pics.jpg";
-import DarkModeIcon from "@mui/icons-material/DarkMode";
-import LightModeIcon from "@mui/icons-material/LightMode";
+import { useContext } from "react";
+import { DarkModeContext } from "../../Context/darkModeContext";
 
-const NavBar = ({ setDarkMode, darkMode }) => {
+const NavBar = () => {
   const [search, setSearch] = useState("");
 
+  const { dispatch } = useContext(DarkModeContext);
   return (
     <main className="navigation">
       <nav className="navBar">
@@ -34,14 +35,11 @@ const NavBar = ({ setDarkMode, darkMode }) => {
             </li>
             <li>
               <Switch
-                checked={darkMode}
-                onChange={(e) => setDarkMode(e.target.checked)}
                 style={{
                   color: "rgb(10, 63, 10)",
                 }}
                 className="icon"
-                /* icon={<LightModeIcon />}
-                checkedIcon={<DarkModeIcon />} */
+                onClick={() => dispatch({ type: "TOGGLE" })}
               />
               <span>Theme</span>
             </li>
