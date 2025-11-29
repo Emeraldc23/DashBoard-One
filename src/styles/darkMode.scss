@@ -88,16 +88,17 @@
   .singlePage {
     background-color: #1a1a1a;
     color: #ccc;
-    box-shadow: none;
+    box-shadow: 2px 2px 5px 0 rgba(201, 201, 201, 0.5);
     .userDetails {
       background-color: #1a1a1a;
       color: #ccc;
       .userInfo {
-        box-shadow: none;
+        box-shadow: 2px 2px 5px 0 rgba(201, 201, 201, 0.5);
       }
       .userSpending {
         background-color: #1a1a1a;
         color: #ccc;
+        box-shadow: 2px 2px 5px 0 rgba(201, 201, 201, 0.5);
       }
     }
     .usertransactions {
@@ -107,33 +108,41 @@
   }
   .newUser {
     background-color: #1a1a1a;
-    .newUserDetails {
-      background-color: #1a1a1a;
-      color: #ccc;
-      .newUserHeading {
-        color: #ccc;
+    .userContent {
+      .newUserDetails {
         background-color: #1a1a1a;
-      }
-      .userForm {
-        .formInput {
-          label {
-            color: #ccc;
-          }
-          input {
-            background-color: #111;
-            color: #ccc;
-            border: 1px solid #444;
-          }
-          select {
-            background-color: #111;
-            color: #ccc;
-            border: 1px solid #444;
-          }
+        color: #ccc;
+        .newUserHeading {
+          color: #ccc;
+          background-color: #1a1a1a;
+          box-shadow: 2px 2px 5px 0 rgba(201, 201, 201, 0.5);
         }
-        .newUserButton {
-          background-color: #0c800c;
-          color: white;
-          border: none;
+        .newUserInfo {
+          background-color: #1a1a1a;
+          color: #ccc;
+          box-shadow: 2px 2px 5px 0 rgba(201, 201, 201, 0.5);
+          .userForm {
+            .formInput {
+              label {
+                color: #ccc;
+              }
+              input {
+                background-color: #111;
+                color: #ccc;
+                border: 1px solid #444;
+              }
+              select {
+                background-color: #111;
+                color: #ccc;
+                border: 1px solid #444;
+              }
+            }
+            .newUserButton {
+              background-color: #0c800c;
+              color: white;
+              border: none;
+            }
+          }
         }
       }
     }
@@ -218,6 +227,19 @@
     .delete {
       color: grey;
       border: 1px solid grey;
+    }
+  }
+  .charts {
+    .chart {
+      background-color: #1a1a1a;
+      color: #ccc;
+      box-shadow: 2px 2px 5px 0 rgba(201, 201, 201, 0.5);
+      .chart_title {
+        color: #ccc;
+      }
+    }
+    .featured {
+      box-shadow: 2px 2px 5px 0 rgba(201, 201, 201, 0.5);
     }
   }
 }

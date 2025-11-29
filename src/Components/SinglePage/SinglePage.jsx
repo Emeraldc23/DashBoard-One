@@ -12,11 +12,21 @@ import {
   Tooltip,
   Bar,
 } from "recharts";
-import userData from "../../../data/UserData";
+
 import { useState } from "react";
+import { useParams } from "react-router-dom";
+import userData from "../../../data/UserData";
 
 const SinglePage = () => {
-  const [viewPage, setViewPage] = useState(false);
+  const [viewPage, setViewPage] = useState(userData);
+
+  const { customerId, productId } = useParams();
+
+  const loadNewData = customerId
+    ? userData.find((data) => data.id === parseInt(customerId))
+    : productId
+    ? userData.find((data) => data.id === parseInt(productId))
+    : null;
 
   const data = [
     {
@@ -56,6 +66,14 @@ const SinglePage = () => {
       amt: 2500,
     },
   ];
+
+  function LoadPageById(id) {
+    viewPage.map((loadSingleData) => {
+      if (loadSingleData.id === id) {
+        return loadSingleData;
+      }
+    });
+  }
   return (
     <div className="singlePageContainer">
       <SideBar />
@@ -70,38 +88,30 @@ const SinglePage = () => {
 
             <div className="userItem">
               <div className="userImage">
-                <img
-                  src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500"
-                  alt=""
-                  className="itemImage"
-                />
+                <img src={loadNewData.img} alt="" className="itemImage" />
               </div>
 
-              {userData.map((user) => {
-                return (
-                  <div className="details" key={user.id}>
-                    <h2 className="itemTitle">{user.userName}</h2>
-                    <div className="detailItem">
-                      <p className="itemKey">
-                        <span>Email:</span>
-                        {user.email}
-                      </p>
-                      <p className="itemValue">
-                        <span>Phone:</span>
-                        {user.phone}
-                      </p>
-                      <p className="itemValue">
-                        <span>Address:</span>
-                        {user.address}
-                      </p>
-                      <p className="itemValue">
-                        <span>Country:</span>
-                        {user.country}
-                      </p>
-                    </div>
-                  </div>
-                );
-              })}
+              <div className="details" key={loadNewData.id}>
+                <h2 className="itemTitle">{loadNewData.userName}</h2>
+                <div className="detailItem">
+                  <p className="itemKey">
+                    <span>Email:</span>
+                    {loadNewData.email}
+                  </p>
+                  <p className="itemValue">
+                    <span>Phone:</span>
+                    {loadNewData.phone}
+                  </p>
+                  <p className="itemValue">
+                    <span>Address:</span>
+                    {loadNewData.address}
+                  </p>
+                  <p className="itemValue">
+                    <span>Country:</span>
+                    {loadNewData.country}
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
           <div className="userSpending">

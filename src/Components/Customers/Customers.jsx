@@ -1,6 +1,6 @@
 import NavBar from "../../widgets/NavBar/NavBar";
 import SideBar from "../../widgets/SideBar/SideBar";
-import React, { useState } from "react";
+import { useState } from "react";
 import "../Customers/customers.scss";
 import { DataGrid } from "@mui/x-data-grid";
 import Paper from "@mui/material/Paper";
